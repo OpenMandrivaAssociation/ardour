@@ -6,9 +6,9 @@
 
 Summary:		Professional multi-track audio recording application
 Name:		ardour
-Version:		9.7.0
+Version:		9.10.0
 Release:		1
-License:		GPLv2+
+License:		GPL-2.0-or-later
 Group:	Sound
 Url:		https://ardour.org/
 Source0:	https://community.ardour.org/srctar/%{oname}-%{version}.tar.bz2
@@ -74,6 +74,7 @@ BuildRequires:	pkgconfig(vamp-sdk) >= 2.1
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(xext)
 BuildRequires:	pkgconfig(xi) >= 1.7.10
+BuildRequires:	pkgconfig(xinerama)
 BuildRequires:	pkgconfig(xrandr) >= 1.5.0
 Requires:	jackit
 Requires:	gtk-engines2
@@ -111,6 +112,7 @@ surfaces like the Mackie Control Universal.
 %{_datadir}/%{name}%{maj}/scripts/
 %{_datadir}/%{name}%{maj}/templates/.stub
 %{_datadir}/%{name}%{maj}/themes/
+%{_datadir}/%{name}%{maj}/us2400/default_us2400.profile
 %{_datadir}/%{name}%{maj}/web_surfaces/
 %{_datadir}/%{name}%{maj}/%{oname}Mono.ttf
 %{_datadir}/%{name}%{maj}/%{oname}Sans.ttf
