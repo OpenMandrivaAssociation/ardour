@@ -6,12 +6,13 @@
 
 Summary:		Professional multi-track audio recording application
 Name:		ardour
-Version:		9.10.0
+Version:		9.11.0
 Release:		1
 License:		GPL-2.0-or-later
 Group:	Sound
 Url:		https://ardour.org/
-Source0:	https://community.ardour.org/srctar/%{oname}-%{version}.tar.bz2
+# community.ardour.org/srctar/ no longer publishes these tarballs.
+Source0:	https://community.ardour.org/src/%{oname}-%{version}.tar.bz2
 Source100:	%{name}.rpmlintrc
 BuildRequires:	desktop-file-utils
 BuildRequires:	doxygen
